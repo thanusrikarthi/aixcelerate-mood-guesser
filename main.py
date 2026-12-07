@@ -22,7 +22,7 @@ def count_moods(data):
         if mood == "Happy":
             happy = happy + 1
         else:
-            sad = sad + 1
+            sad = sad + 2
     return happy, sad
 print("Mood Count:", count_moods(train_data))
 
